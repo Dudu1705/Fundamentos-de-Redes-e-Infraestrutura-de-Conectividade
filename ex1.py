@@ -1,0 +1,6 @@
+n1 = int(input("Digite o primeiro inteiro: "))
+n2 = int(input("Digite o segundo inteiro: "))
+n3 = float(input("Digite um número real: "))
+print("Produto:", n1 * (n2/2))
+print("Soma:", (n1*3) + n3)
+print("Cubo:", n3**3)
